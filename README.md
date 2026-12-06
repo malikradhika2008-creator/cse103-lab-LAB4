@@ -147,3 +147,49 @@ Missing Values Filled: 2
 Category Averages:
 Drink: 8.00
 Food: 15.00
+FPL22: Sales Visualization with Matplotlib and Seaborn
+
+> *Note:* The submitted charts (sales_line.png and sales_bar.png) were generated using *Sample 1*.
+
+### Sample 1: Monthly sales data (Used for submitted PNG charts)
+*Input:*
+text
+4
+Jan 1500.50
+Feb 2300.00
+Mar 1850.75
+Apr 2750.25
+
+*Output:*
+text
+Total Sales: 8401.50
+Highest Sales: Apr (2750.25)
+
+
+### Sample 2: Tied highest sales values (selects first record)
+*Input:*
+text
+4
+North 4200
+South 5000
+East 5000
+West 3100
+
+*Output:*
+text
+Total Sales: 17300.00
+Highest Sales: South (5000.00)
+
+
+### Sample 3: Sales with zero value included
+*Input:*
+text
+3
+Q1 0
+Q2 1250.4
+Q3 949.6
+
+*Output:*
+text
+Total Sales: 2200.00
+Highest Sales: Q2 (1250.40)
