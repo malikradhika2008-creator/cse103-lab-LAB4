@@ -193,3 +193,54 @@ Q3 949.6
 text
 Total Sales: 2200.00
 Highest Sales: Q2 (1250.40)
+. FPL23: Student Performance Analytics
+
+> *Note:* The submitted student_report.csv file was generated using *Sample 1*.
+
+### Sample 1: Topper tie and attendance failure (Used for student_report.csv)
+*Input:*
+text
+4
+Aarav 80 90 85 92
+Riya 90 85 80 88
+Kabir 70 75 80 70
+Neha 35 60 65 85
+
+*Output:*
+text
+Class Average: 74.58
+Highest Average: Aarav (85.00)
+Students Passed: 2
+Failed Students: Kabir, Neha
+
+
+### Sample 2: All students pass (Failed Students: None)
+*Input:*
+text
+3
+Ananya 75 80 85 90
+Dev 60 65 70 75
+Zoya 92 95 98 96
+
+*Output:*
+text
+Class Average: 81.11
+Highest Average: Zoya (95.00)
+Students Passed: 3
+Failed Students: None
+
+
+### Sample 3: Student fails solely due to low attendance (74 < 75)
+*Input:*
+text
+3
+Rohan 95 92 98 74
+Meera 50 55 60 80
+Sana 88 84 86 91
+
+*Output:*
+text
+Class Average: 78.67
+Highest Average: Rohan (95.00)
+Students Passed: 2
+Failed Students: Rohan
