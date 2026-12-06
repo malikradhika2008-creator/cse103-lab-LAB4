@@ -93,3 +93,57 @@ Sana 45 60
 *Output:*
 text
 No Eligible Students
+FPL21: Missing-Value Cleaning and Group Summary
+
+### Sample 1: Multiple categories with missing values (NA)
+*Input:*
+text
+6
+Electronics 200
+Clothing 50
+Electronics 300
+Electronics NA
+Clothing 70
+Clothing NA
+
+*Output:*
+text
+Missing Values Filled: 2
+Category Averages:
+Clothing: 60.00
+Electronics: 250.00
+
+
+### Sample 2: No missing values
+*Input:*
+text
+4
+Books 15
+Toys 25
+Books 25
+Toys 35
+
+*Output:*
+text
+Missing Values Filled: 0
+Category Averages:
+Books: 20.00
+Toys: 30.00
+
+
+### Sample 3: Decimal values and multiple missing entries in one group
+*Input:*
+text
+5
+Food 12.5
+Food NA
+Food 17.5
+Drink 8.0
+Drink NA
+
+*Output:*
+text
+Missing Values Filled: 2
+Category Averages:
+Drink: 8.00
+Food: 15.00
