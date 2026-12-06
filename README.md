@@ -44,3 +44,52 @@ Minimum: 2
 Mean: 4.33
 Elements at indices 1, 3, 5, ...: [7]
 Array after adding 5: [ 9 12  7]
+## 2. FPL20: Pandas Filtering and Sorting
+
+### Sample 1: Eligible students with standard sorting
+*Input:*
+text
+4
+Aarav 85 90
+Riya 55 80
+Kabir 92 78
+Neha 70 70
+
+*Output:*
+text
+  name  marks  attendance
+ Kabir     92          78
+ Aarav     85          90
+Total Eligible Count: 2
+
+
+### Sample 2: Tied marks (sorted alphabetically by name)
+*Input:*
+text
+4
+Zoya 88 85
+Ananya 88 92
+Rohan 60 75
+Dev 88 80
+
+*Output:*
+text
+   name  marks  attendance
+ Ananya     88          92
+    Dev     88          80
+   Zoya     88          85
+  Rohan     60          75
+Total Eligible Count: 4
+
+
+### Sample 3: No eligible students
+*Input:*
+text
+3
+Meera 59 95
+Arjun 80 74
+Sana 45 60
+
+*Output:*
+text
+No Eligible Students
